@@ -2,11 +2,11 @@
 
 <div align="center">
 
-![Master Skill](https://img.shields.io/badge/Master_Skill-1-F95C2F?style=flat-square) ![Internal Modules](https://img.shields.io/badge/Internal_Modules-8-F95C2F?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-F95C2F?style=flat-square) ![OpenCode](https://img.shields.io/badge/OpenCode-Compatible-F95C2F?style=flat-square) [[https://github.com/TheMamunZx/ai-game-media-studio/actions/workflows/ci.yml/badge.svg]](https://github.com/TheMamunZx/ai-game-media-studio/actions/workflows/ci.yml) [[https://img.shields.io/badge/License-MIT-green.svg]](LICENSE) [[https://img.shields.io/github/v/release/TheMamunZx/ai-game-media-studio]](https://github.com/TheMamunZx/ai-game-media-studio/releases)
+![Master Skill](https://img.shields.io/badge/Master_Skill-1-F95C2F?style=flat-square) ![Internal Modules](https://img.shields.io/badge/Internal_Modules-8-F95C2F?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-F95C2F?style=flat-square) ![OpenCode](https://img.shields.io/badge/OpenCode-Compatible-F95C2F?style=flat-square) <a href="https://github.com/TheMamunZx/ai-game-media-studio/actions/workflows/ci.yml"><img src="https://github.com/TheMamunZx/ai-game-media-studio/actions/workflows/ci.yml/badge.svg" alt="CI"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a> <a href="https://github.com/TheMamunZx/ai-game-media-studio/releases"><img src="https://img.shields.io/github/v/release/TheMamunZx/ai-game-media-studio" alt="Release"></a>
 
 **Coordinated game systems, 3D rendering, graphics, audio, and media pipelines for AI-driven development.**
 
-**Language:** English | [বাংলা](README_BN.md)
+<strong>Language:</strong> English | <a href="README_BN.md">বাংলা</a>
 
 [Quick Start](#quick-start) • [Master Skill](#master-skill-architecture) • [Modules](#internal-specialist-modules) • [Workflow](#game-and-media-development-workflow) • [Installation](#claude-code-installation) • [Documentation](#documentation-and-resources)
 
