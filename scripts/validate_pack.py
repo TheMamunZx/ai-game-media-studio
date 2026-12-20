@@ -49,6 +49,7 @@ else:
 link_re=re.compile(r"\[([^\]]*?)\]\(([^)]*?)\)")
 def iter_markdown_files():
     yield ROOT / "README.md"
+    yield ROOT / "README_BN.md"
     for base in [BASE, AGENTS_BASE]:
         skill=base / "SKILL.md"
         if skill.is_file():

@@ -2,9 +2,11 @@
 
 <div align="center">
 
-![Master Skill](https://img.shields.io/badge/Master_Skill-1-F95C2F?style=flat-square) ![Internal Modules](https://img.shields.io/badge/Internal_Modules-8-F95C2F?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-F95C2F?style=flat-square) ![OpenCode](https://img.shields.io/badge/OpenCode-Compatible-F95C2F?style=flat-square)
+![Master Skill](https://img.shields.io/badge/Master_Skill-1-F95C2F?style=flat-square) ![Internal Modules](https://img.shields.io/badge/Internal_Modules-8-F95C2F?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-F95C2F?style=flat-square) ![OpenCode](https://img.shields.io/badge/OpenCode-Compatible-F95C2F?style=flat-square) [[https://github.com/TheMamunZx/ai-game-media-studio/actions/workflows/ci.yml/badge.svg]](https://github.com/TheMamunZx/ai-game-media-studio/actions/workflows/ci.yml) [[https://img.shields.io/badge/License-MIT-green.svg]](LICENSE) [[https://img.shields.io/github/v/release/TheMamunZx/ai-game-media-studio]](https://github.com/TheMamunZx/ai-game-media-studio/releases)
 
 **Coordinated game systems, 3D rendering, graphics, audio, and media pipelines for AI-driven development.**
+
+**Language:** English | [বাংলা](README_BN.md)
 
 [Quick Start](#quick-start) • [Master Skill](#master-skill-architecture) • [Modules](#internal-specialist-modules) • [Workflow](#game-and-media-development-workflow) • [Installation](#claude-code-installation) • [Documentation](#documentation-and-resources)
 
@@ -83,7 +85,7 @@ ai-game-media-studio (Master Skill)
 | **design-quality-critic** | Design Review | Design critique, quality assessment, polish recommendations |
 | **product-experience-engineer** | UX Engineering | Player experience, accessibility, control schemes, feedback |
 
-**Total Modules**: 8 specialist references • 3 human-centered quality modules
+**Total Modules**: 8 specialist references (including 3 human-centered design modules)
 
 ## Game and Media Development Workflow
 
@@ -326,7 +328,7 @@ The Master Skill automatically:
 
 ### Skill Discovery
 
-Claude Code automatically discovers skills in `.claude/skills/` directories.
+Claude Code automatically discovers skills in `.claude/skills/` directories. The companion `.agents/skills/ai-game-media-studio/` mirror is kept in sync with `.claude/skills/ai-game-media-studio`, and `scripts/validate_pack.py` enforces parity between both.
 
 ### Invocation
 
@@ -356,7 +358,7 @@ Confirm `ai-game-media-studio` appears in the available skills list.
 
 ### Skill Discovery
 
-OpenCode discovers skills using the `@` mention syntax.
+OpenCode discovers skills using the `@` mention syntax. The companion `.agents/skills/ai-game-media-studio/` mirror is kept in sync with `.claude/skills/ai-game-media-studio`, and `scripts/validate_pack.py` enforces parity between both.
 
 ### Invocation
 
@@ -809,6 +811,9 @@ A: Mobile development guidance provided through game engine modules. Platform-sp
 ```bash
 # Validate skill structure and integrity
 python scripts/validate_pack.py
+
+# Scaffold a new game/media project
+python scripts/new_project.py <project-name> --output <dir>
 ```
 
 Validation checks:
@@ -824,7 +829,7 @@ Validation checks:
 
 **Game Development**:
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/)
-- [Real-Time Rendering Resources](http://www.realtimerendering.com/)
+- [Real-Time Rendering Resources](https://www.realtimerendering.com/)
 - [Learn OpenGL](https://learnopengl.com/)
 
 **Graphics Programming**:
@@ -843,7 +848,7 @@ Validation checks:
 
 ## License
 
-[LICENSE](LICENSE)
+Released under the MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
