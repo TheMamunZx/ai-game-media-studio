@@ -1,0 +1,36 @@
+name: Validate and Smoke Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate pack
+        run: python scripts/validate_pack.py
+
+      - name: Smoke test new_project scaffolding
+        run: |
+          python scripts/new_project.py ci-smoke --output /tmp/ci-smoke
+          test -d /tmp/ci-smoke/ci-smoke/src/game
+          test -d /tmp/ci-smoke/ci-smoke/assets/shaders
+          test -d /tmp/ci-smoke/ci-smoke/scenes
+          test -f /tmp/ci-smoke/ci-smoke/docs/architecture.md
+          test -f /tmp/ci-smoke/ci-smoke/README.md
+
+      - name: Verify path-traversal rejection
+        run: |
+          if python scripts/new_project.py "../escape" --output /tmp/ci-traversal; then
+            echo "ERROR: path traversal was not rejected"
+            exit 1
+          fi

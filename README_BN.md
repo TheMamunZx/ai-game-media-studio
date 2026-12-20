@@ -25,3 +25,7 @@ OpenCode:
 এই Repository AI Model বা API দেয় না। বাইরের Provider, API Key, Tool, Permission, Dependency ও Hardware প্রয়োজন হলে সেগুলো আলাদাভাবে Configure করতে হবে। কাজ সত্যিই Build/Test/Generate না হলে Agent সেটি সম্পন্ন হয়েছে বলে দাবি করতে পারবে না।
 
 বিস্তারিত ইংরেজি নির্দেশনা: [README.md](README.md)।
+
+## লাইসেন্স
+
+[LICENSE](LICENSE)

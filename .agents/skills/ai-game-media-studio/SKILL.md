@@ -9,7 +9,7 @@ description: "Coordinate end-to-end ai game & media studio workflows from one ma
 Create playable and media-rich experiences with a coherent art direction, predictable real-time or offline pipelines, measurable performance, and accessible controls.
 
 ## Use this skill when
-The user asks to create, extend, analyze, or deliver a ai game & media studio project and expects one coordinated workflow rather than manually selecting individual specialist skills.
+The user asks to create, extend, analyze, or deliver an AI Game & Media Studio project and expects one coordinated workflow rather than manually selecting individual specialist skills.
 
 ## Invocation contract
 This is the only selectable skill in this repository. The specialist modules below are internal reference playbooks, not separate skills to invoke. Start from the user's brief, load only relevant references, and coordinate the complete workflow.

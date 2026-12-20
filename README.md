@@ -841,6 +841,10 @@ Validation checks:
 - [Unreal Engine Documentation](https://docs.unrealengine.com/)
 - [Godot Documentation](https://docs.godotengine.org/)
 
+## License
+
+[LICENSE](LICENSE)
+
 ---
 
 <div align="center">
